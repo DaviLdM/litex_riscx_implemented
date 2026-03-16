@@ -1,0 +1,3 @@
+tem um env aqui (ambiente virtual)
+use "virtual" para iniciar o env
+e "closevirtual" p fechar

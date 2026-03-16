@@ -1,0 +1,15 @@
+.venv/
+build/
+*.bin
+*.o
+*.a
+*.so
+*.log
+__pycache__/# Python virtual env
+.venv/
+venv/
+env/
+
+# LiteX build
+build/
+sim/
